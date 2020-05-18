@@ -10,47 +10,18 @@ The program will run for m seconds, or when any one thread has failed to form a 
 
 __________________________________________________________________________________________________________________________
 
-# **Group members and responsibilities**
+# Contents
 
-| Members  | Matrics No | Responsibilities |
-| ------------- | ------------- | ------------- |
-| MELVIN ANAK EDWARD TUAH  | WIF170076 17196350/1  | <ul><li>Group Leader</li><li>Classes & Data Structure</li><li>Threads & Executor</li></ul> |
-| ANDRE TAI WEI XIANG  | WIF170021 17120601/1 | <ul><li>Classes & Data Structure</li><li>Graphical User Interface (GUI)</li><li>User Inputs</li><li>End Data Sets</li></ul> |
-| MUHAMAD SYAFIQ BIN ABDUL RAZAK | WIF170091 17063673/1  | <ul><li>Classes & Data Structure</li><li>Graphical User Interface (GUI)</li><li>Data Visualisation</li><li>Graphical Buffer</li></ul> |
-| GONG CHENYUE | WIF170710 17195251/1 | <ul><li>Classes & Data Structure</li><li>Logic (Executor with Timer)</li></ul> |
+[Group Members and Responsibilities](GroupMembers)
 
-__________________________________________________________________________________________________________________________
+[Project Planning](ProjectPlanning)
 
-# **Project Planning**
+[Selection of Development Tool](DevTools)
 
-![Agile Development](https://hackernoon.com/drafts/6t8232hs.png)
+[Project Design](ProjectDesign)
 
-For this assignment, we have decided to use Agile software development with prototyping. With this method, we can break the assignment into a few parts and work incrementally. The table below shows our scheduled plan on the different tasks.
+[Progress Of Project](ProgressOfProject)
 
-| ID | Task Name | Week 6 | Week 7 | Week 8 | Week 9 | Week 10 | Week 11 | Week 12 | Week 13 |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 | Problem Analysis | ✓| | | | | | | |
-| 2 | Tools Selection & Mastering| ✓| ✓| | | | | | |
-| 3 | Preliminary System Design | ✓| ✓| ✓| | | | | |
-| 4 | Initial Prototype Development | ✓| ✓| ✓| | | | | |
-| 5 | Detailed System Design | | | ✓| ✓| ✓| | | |
-| 6 | System Testing and Evolution | | | | ✓| ✓| | | |
-| 7 | System deployment | | | | | ✓| ✓| | |
-| 8 | Documentation & Wiki Report| ✓| ✓| ✓| ✓| ✓| ✓| ✓| ✓|
-
-__________________________________________________________________________________________________________________________
-
-# **Selection of development tool**
-For this assignment, we use Java to program our system. To enable a more collaborative environment, we have opted to use **JDK 11 (release 11.0.7)** and **Apache NetBeans IDE 11.3** as the IDE of choice. By standardizing the JDK and IDE we are able to share our works with disregards to dependency or incompatibility issues. JDK 11 is the latest most stable version and it allows us to use Java Utils such as Threads and Concurrent. Apache NetBeans IDE 11.3 was chosen as it is not only a simple and powerful IDE but it also has its own built in GUI builder with Swing.
-
-**GitHub** is used to enable sharing of codes for development and this also allows us to create a Wiki/Report for our assignment. **Microsoft Teams** is our main communication space where we can communicate easily through chats and calls. 
-
-__________________________________________________________________________________________________________________________
-# **Program Design**
-_TO DO_
-
-__________________________________________________________________________________________________________________________
-# **Issues encountered and solutions**
-_TO DO_
+[Issues encountered and solutions](Issues)
 
 __________________________________________________________________________________________________________________________
