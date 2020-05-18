@@ -1,5 +1,5 @@
 # Contents
-[Home](Home)
+[Assignment Overview](Home)
 
 [Group Members and Responsibilities](GroupMembers)
 
