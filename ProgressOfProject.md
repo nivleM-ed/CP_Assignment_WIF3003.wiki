@@ -16,4 +16,12 @@ Improved on the initial logic after realizing a flaw in our understanding of the
 Logic on termination of thread after it reaches the maximum execution time has been improved to run in each thread individually instead of an overall shutdown. The condition for the thread to continually run is **_while (failure < MAX_FAILURE && !endToken && !checkTime(start))_**. EndToken will be false if there are still available edges to me made. CheckTime method return false when the maximum execution time has not been reached.
 
 ## Week 9 (17/May/2020 - 23/May/2020)
+![Prototype Demo](https://github.com/nivleM-ed/CP_Assignment_WIF3003/blob/master/WikiImages/prototypeDemo.gif)
+
+The GIF shows a simple demo of the program without GUI.
+
+Improved on Github Wiki for first Interim Assessment.
+Started experimenting on GUI and graphics drawing with threads.
+
+## Week 10 (24/May/2020 - 30/May/2020)
 _TO DO (WILL BE UPDATED EVERY END OF WEEK)_
