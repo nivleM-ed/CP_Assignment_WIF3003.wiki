@@ -24,4 +24,28 @@ Improved on Github Wiki for first Interim Assessment.
 Started experimenting on GUI and graphics drawing with threads.
 
 ## Week 10 (24/May/2020 - 30/May/2020)
+We have discussed about the GUI layout and technologies used.
+![First GUI Design](https://github.com/nivleM-ed/CP_Assignment_WIF3003/blob/master/WikiImages/GUI_sample1.PNG)
+In the first design, the user will be greeted with a window prompting the inputs. After the button is pressed, another window will open to show the visualization.
+
+![Second GUI Design](https://github.com/nivleM-ed/CP_Assignment_WIF3003/blob/master/WikiImages/GUI_sample2.PNG)
+In the second design, everything will be done within a window. User input will be at the top right and the results will also be shown in the same windows. We have decided to use this design as it feels neat and compact. It also allows for multiple games.
+
+We have decided to use the in-house UI function of Netbeans for the UI of this assignment as it is straight foward.
+
+## Week 11(31/May/2020 - 6/June/2020)
+We have decided to not use the in-house UI function of Netbeans because it does not allow us to declare and define our own UI component. We created a class LinesComponent which extends JComponent. The purpose of this class is to draw lines whenever an edge is created by the worker class. The picture below shows the final user interface.
+![Final GUI](https://github.com/nivleM-ed/CP_Assignment_WIF3003/blob/master/WikiImages/GUI_final.PNG)
+
+The working prototype of the application can be seen in the GIF below.
+![Working Prototype](https://github.com/nivleM-ed/CP_Assignment_WIF3003/blob/master/WikiImages/working_prototype.gif)
+
+Different colored lines represent the different threads that create that edge. At the end of each game, the user can click the restart button to play again. There are still some issues with this prototype which are:
+* Colors are only limited to 10 colors. (Which means there can only be 10 players)
+* Time limit is approximate to the number the user enters (i.e. user enter a time limit of 10 seconds but the threads will end between 10 - 13 seconds)
+* Validation of inputs have not been implemented (i.e. there will be no error prompt if the user enters a String instead of an Integer)
+* Output is expected to show a real-time log but it does not (Due to the UI not updating the JTextArea, we can only show the last output)
+The following issues are being worked on.
+
+## Week 12 (7/June/2020 - 13/June/2020)
 _TO DO (WILL BE UPDATED EVERY END OF WEEK)_
