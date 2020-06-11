@@ -12,3 +12,5 @@
 [Progress Of Project](ProgressOfProject)
 
 [Issues encountered and solutions](Issues)
+
+[Short Demo Video](ShortDemoVideo)
