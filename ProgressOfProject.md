@@ -48,4 +48,6 @@ Different colored lines represent the different threads that create that edge. A
 The following issues are being worked on.
 
 ## Week 12 (7/June/2020 - 13/June/2020)
-_TO DO (WILL BE UPDATED EVERY END OF WEEK)_
+A finalized version of the application has been done along with an executable file for the application. Comments have been added to explain the flow of code properly.
+A video was made to explain what was done along with the lessons learnt by each group members.
+The video can be found [here](https://drive.google.com/drive/folders/17oCNC441NLYu7zNU2Nljek8BnnrAqI9p?usp=sharing).
